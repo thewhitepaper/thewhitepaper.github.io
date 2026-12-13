@@ -93,3 +93,12 @@ author = "paranoic"
 pub_date = "2026-12-12"
 publish = true
 featured = false
+
+[[article]]
+file = "voice.md"
+path = "/1473"
+title = "◾️◾️◾️◾️◾️◾️◾️◾️◾️◾️"
+author = "paranoic"
+pub_date = "2026-12-13"
+publish = true
+featured = false
