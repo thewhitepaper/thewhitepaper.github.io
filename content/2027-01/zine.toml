@@ -3,3 +3,12 @@ number = 51
 title = "2027-01"
 publish = true
 
+
+[[article]]
+file = "voice.md"
+path = "/1493"
+title = "◾️◾️◾️◾️◾️◾️◾️◾️◾️◾️"
+author = "paranoic"
+pub_date = "2027-01-01"
+publish = true
+featured = true
